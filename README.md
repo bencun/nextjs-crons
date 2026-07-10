@@ -345,6 +345,18 @@ Built with:
 
 - [node-cron](https://github.com/node-cron/node-cron) - Cron scheduling
 
+# Development
+
+Enable Corepack:
+```bash
+corepack enable
+```
+
+Install deps:
+```bash
+pnpm i
+```
+
 ---
 
 Made with ❤️ for the Next.js community
